@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="parquimetro.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="parquimetro-box">
+            <h1>Parquímetro</h1>
+
+            <div class="input-group">
+                <label for="inputValor">Insira o valor (R$):</label>
+                <input type="number" id="inputValor" placeholder="0.00">
+            </div>
+
+            <button id="btnCalcular">Confirmar Valor</button>
+
+            <div class="tela-digital">
+                <div class="info">
+                    <span>Tempo:</span>
+                    <span id="displayTempo" class="valor-lcd">--</span>
+                </div>
+                
+                <div class="divisor"></div>
+
+                <div class="info">
+                    <span>Troco:</span>
+                    <span id="displayTroco" class="valor-lcd">--</span>
+                </div>
+            </div>
+
+            <p id="mensagemErro" class="erro"></p>
+        </div>
+    </div>
+
+    <script src="parquimetro.js"></script>
+
+</body>
+</html>
